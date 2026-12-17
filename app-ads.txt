@@ -1,1 +1,2 @@
 google.com, pub-8144392055317892, DIRECT, f08c47fec0942fa0
+inmobi.com, 74f7122a49fd4ca8978dc2247650bae4, DIRECT, 83e75a7ae333ca9d
